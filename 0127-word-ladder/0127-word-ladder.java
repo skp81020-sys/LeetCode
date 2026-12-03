@@ -1,52 +1,45 @@
 class Solution {
-    public  List<String>  neighbhours(String  word, HashSet<String> set){
-        List<String> neighbhours=new ArrayList<>();
-
-        for(int i=0;i<word.length();i++){
-            for(char ch='a';ch <='z';ch++){
-                if(ch!=word.charAt(i)){
-                    String newWord=word.substring(0,i)+ch+word.substring(i+1);
-                    if(set.contains(newWord)){
-                         neighbhours.add(newWord);
-                    }
-                }
-            }
+    class Pair{
+        String str;
+        int i;
+        Pair(String str , int i){
+            this.i=i;
+            this.str=str;
         }
-        return  neighbhours;
     }
     public int ladderLength(String beginWord, String endWord, List<String> wordList) {
-       HashSet<String> set=new HashSet<>(wordList); 
-       if(!set.contains(endWord)){
-            return 0;
-       }
-       Queue<String> q=new LinkedList<>();
-       q.add(beginWord);
-       if(set.contains(beginWord)){
-            set.remove(beginWord);
-       }
+        HashSet<String> s=new HashSet<>();
+        for(int i=0;i<wordList.size();i++){
+            s.add(wordList.get(i));
+        }
+        if(!s.contains(endWord)) return 0;
+        s.add(beginWord);
 
-       int level=0;
-       // Bfs travesal 
-       while(!q.isEmpty()){
-            int currSize=q.size();
-
-            for(int i=0;i<currSize;i++){
-                String  Node=q.remove();
-                if(Node.equals(endWord)){
-                    return level+1;
-                }
+        Queue<Pair> q=new LinkedList<>();
+        q.add(new Pair(beginWord,1));
+        while(!q.isEmpty()){
+            Pair p=q.poll();
+            int index=p.i;
+            String w=p.str;
+            s.remove(w);
+            if(w.equals(endWord)) return index;
             
-            List<String> neighbhours=neighbhours(Node,set);
-            for(String word:neighbhours){
-                    q.add(word);
-                    set.remove(word);
+            char[] temp=w.toCharArray();
+            for(int i=0;i<temp.length;i++){
+                char ch=temp[i];
+                 for(char c='a';c<='z';c++){
+                    temp[i]=c;
+                    String newString=new String(temp);
+                    if(s.contains(newString)){
+                         s.remove(newString); 
+                         q.add(new Pair(newString,index +1));
+                    }
+                 }
+                 temp[i]=ch;
             }
 
-           
-            }
-             level++;
-       }
+        }
 
-       return 0;
+        return 0;
     }
 }
