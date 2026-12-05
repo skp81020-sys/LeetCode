@@ -1,15 +1,20 @@
 class Solution {
-    public int rob(int[] arr) {
-         int n=arr.length;
-        if(n==1)  return arr[0];
-        if(n==2)  return Math.max(arr[0], arr[1]);
+    // int ans=0;
+    int n;
+    int ans[];
+    int fun(int i,int nums[]){
+        if(i >= n  || i + 1 >n ) return 0;
+        if(ans[i] !=-1) return ans[i];
+        int a=nums[i] + fun(i+2,nums);
+        int b=fun(i+1,nums); 
 
-        int dp[]=new int[n];
-        dp[0]=arr[0];
-        dp[1]= Math.max(arr[0], arr[1]);
-        for(int i=2;i<n;i++){
-            dp[i]=Math.max(arr[i]+dp[i-2], dp[i-1]);
-        }
-        return dp[n-1];
+        return  ans[i]=Math.max(a,b);
+    }
+    public int rob(int[] nums) {
+        n=nums.length;
+        ans =new int[n];
+        Arrays.fill(ans,-1);
+       return  fun(0,nums);
+         
     }
 }
