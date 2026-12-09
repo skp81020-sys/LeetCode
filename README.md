@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/skp81020-sys/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0416-partition-equal-subset-sum](https://github.com/skp81020-sys/LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/skp81020-sys/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0494-target-sum](https://github.com/skp81020-sys/LeetCode/tree/master/0494-target-sum) |
 | [0502-ipo](https://github.com/skp81020-sys/LeetCode/tree/master/0502-ipo) |
 | [0503-next-greater-element-ii](https://github.com/skp81020-sys/LeetCode/tree/master/0503-next-greater-element-ii) |
 | [0518-coin-change-ii](https://github.com/skp81020-sys/LeetCode/tree/master/0518-coin-change-ii) |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/skp81020-sys/LeetCode/tree/master/0300-longest-increasing-subsequence) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/skp81020-sys/LeetCode/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0416-partition-equal-subset-sum](https://github.com/skp81020-sys/LeetCode/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/skp81020-sys/LeetCode/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/skp81020-sys/LeetCode/tree/master/0509-fibonacci-number) |
 | [0516-longest-palindromic-subsequence](https://github.com/skp81020-sys/LeetCode/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/skp81020-sys/LeetCode/tree/master/0518-coin-change-ii) |
@@ -664,6 +666,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/skp81020-sys/LeetCode/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/skp81020-sys/LeetCode/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/skp81020-sys/LeetCode/tree/master/0257-binary-tree-paths) |
+| [0494-target-sum](https://github.com/skp81020-sys/LeetCode/tree/master/0494-target-sum) |
 ## Topological Sort
 |  |
 | ------- |
@@ -919,4 +922,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/skp81020-sys/LeetCode/tree/master/0207-course-schedule) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/skp81020-sys/LeetCode/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/skp81020-sys/LeetCode/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
