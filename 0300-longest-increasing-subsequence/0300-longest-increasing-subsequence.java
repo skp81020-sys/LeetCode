@@ -1,42 +1,28 @@
 class Solution {
-    public static  int Lis(int arr[]){
-        HashSet<Integer> hs=new HashSet<>();
+    int n;
+    int memo[][];
+    // int ofset;
+    int isLength(int i,int nums[],int prev){
+        if(i==n) return 0;
+        
+        if(memo[i][prev+1] !=-1) return memo[i][prev+1];
 
-        for (Integer integer : arr) {
-            hs.add(integer);
+         if (prev != -1 && nums[prev] >= nums[i]) {
+            return isLength(i+1,nums,prev);
         }
-        int arr2[]=new int[hs.size()];
-        int k=0;
-         for (int num : hs) {
-            arr2[k++]=num;
-         }
-         Arrays.sort(arr2);
-        int n=arr.length;
-        int m=arr2.length;
-        int dp[][]=new int[n+1][m+1];
-        // Base of the Arrays 
-        for(int i=0;i<n+1;i++){
-            dp[i][0]=0;
-        }
-        for(int i=0;i<m+1;i++){
-            dp[0][i]=0;
-        }
+        
+        int a=1 + isLength(i+1,nums,i);
+        int b=isLength(i+1,nums,prev);
 
-        int ans=0;
-        for(int i=1;i<n+1;i++){
-            for(int j=1;j<m+1;j++){
-                if(arr[i-1] == arr2[j-1] ){
-                    dp[i][j]=dp[i-1][j-1]+1;
-                   
-                }
-                else{
-                    dp[i][j]=Math.max(dp[i-1][j], dp[i][j-1]);
-                }
-            }
-        }
-        return  dp[n][m];
+        return memo[i][prev+1]=Math.max(a,b);
     }
     public int lengthOfLIS(int[] nums) {
-        return Lis(nums);
+        n=nums.length;
+        // ofset=10001;
+        memo=new int[n][n+1];
+        for(int i=0;i<n;i++){
+            Arrays.fill(memo[i],-1);
+        }
+        return isLength(0,nums,-1);
     }
 }
