@@ -1,41 +1,28 @@
 class Solution {
-     public static boolean sumSubset(int target,int arr[],int i,int sum,int dp[][]){
-         // Base Case 
-         if(i==arr.length) return false;
-         if(sum==target) return true;
-         if(dp[i][sum]!=-1){
-            if(dp[i][sum]==1){
-                return true;
-            }
-            else{
-                return false;
-            }
-            
-         }
-         // include 
-        boolean ans =sumSubset(target,arr,i+1,sum+arr[i],dp) ||  sumSubset(target,arr,i+1,sum,dp);
-         if(ans ==true){
-            dp[i][sum]=1;
-         }
-         else{
-            dp[i][sum]=0;
-         }
-        return ans;
-
-    }
     public boolean canPartition(int[] arr) {
         int sum=0;
-        int n=arr.length;
-        for(int i=0;i<arr.length;i++){
-            sum +=arr[i];
+        for(int num : arr){
+            sum  +=num;
         }
-        int dp[][]=new  int[n][sum+1];
-        for(int i=0;i<n;i++){
-            for(int j=0;j<sum+1;j++){
-                dp[i][j]=-1;
+        int n=arr.length;
+        if(sum % 2 !=0) return false;
+        sum =sum/2;
+        boolean dp[][]=new boolean[n+1][sum+1];
+        // base case
+        dp[n][0]=true;
+        
+        for(int i=n-1;i>=0;i--){
+            for(int j=0;j<=sum;j++){
+                if(arr[i] > j ){
+                     dp[i][j]=dp[i+1][j];;
+                }else {
+                    boolean a=dp[i+1][j-arr[i]];
+                    boolean b=dp[i+1][j];
+                    dp[i][j]=a || b;
+                }
             }
         }
-        if(sum %2==1) return false;
-        return sumSubset(sum/2,arr,0,0,dp);
+        
+        return dp[0][sum];
     }
 }
