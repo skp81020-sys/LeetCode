@@ -1,28 +1,19 @@
 class Solution {
-    int n;
-    int memo[][];
-    // int ofset;
-    int isLength(int i,int nums[],int prev){
-        if(i==n) return 0;
-        
-        if(memo[i][prev+1] !=-1) return memo[i][prev+1];
-
-         if (prev != -1 && nums[prev] >= nums[i]) {
-            return isLength(i+1,nums,prev);
-        }
-        
-        int a=1 + isLength(i+1,nums,i);
-        int b=isLength(i+1,nums,prev);
-
-        return memo[i][prev+1]=Math.max(a,b);
-    }
     public int lengthOfLIS(int[] nums) {
-        n=nums.length;
-        // ofset=10001;
-        memo=new int[n][n+1];
-        for(int i=0;i<n;i++){
-            Arrays.fill(memo[i],-1);
+        int n=nums.length;
+        int ans[]=new int[n];
+         Arrays.fill(ans, 1);
+        // ans[0]=1;
+        int p=1;
+        for(int i=1;i<n;i++){
+            for(int j=i-1;j>=0;j--){
+                if(nums[j] < nums[i]){
+                    ans[i]=Math.max(ans[i],ans[j]+1);
+                }
+            }
+            p=Math.max(p,ans[i]);
         }
-        return isLength(0,nums,-1);
+
+        return p;
     }
 }
