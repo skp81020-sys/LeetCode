@@ -566,6 +566,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3331-find-subtree-sizes-after-changes](https://github.com/skp81020-sys/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3498-reverse-degree-of-a-string](https://github.com/skp81020-sys/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/skp81020-sys/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3983-subsequence-after-one-replacement](https://github.com/skp81020-sys/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 | [4036-lexicographically-largest-string-after-pair-transformations](https://github.com/skp81020-sys/LeetCode/tree/master/4036-lexicographically-largest-string-after-pair-transformations) |
 ## Math
 |  |
@@ -709,6 +710,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0986-interval-list-intersections](https://github.com/skp81020-sys/LeetCode/tree/master/0986-interval-list-intersections) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/skp81020-sys/LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/skp81020-sys/LeetCode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3983-subsequence-after-one-replacement](https://github.com/skp81020-sys/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## Monotonic Stack
 |  |
 | ------- |
