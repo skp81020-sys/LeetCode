@@ -1,12 +1,20 @@
 class Solution {
     public long maxProduct(int[] nums) {
         int n=nums.length;
-         for(int i=0;i<n;i++){
-            if(nums[i] < 0) nums[i]=-1 * nums[i];
-         }
+        long first=0;
+        long second=0;
 
-         Arrays.sort(nums);
-
-         return (long) nums[n-2] * nums[n-1] * 100000;
+        for(int x : nums){
+            if( first < Math.abs(x)){
+                second=first;
+                first=Math.abs(x);
+            }else if (Math.abs(x)> second) {
+                second =  Math.abs(x);
+            
+          }  
+           
+        }
+         
+       return first * second * 100000L;
     }
 }
