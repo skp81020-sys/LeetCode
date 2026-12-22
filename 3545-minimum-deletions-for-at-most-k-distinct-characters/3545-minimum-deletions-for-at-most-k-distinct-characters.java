@@ -1,34 +1,25 @@
 class Solution {
-    class pair{
-        char ch;
-        int fre;
-        pair(char ch ,int fre){
-            this.ch=ch;
-            this.fre=fre;
-        }
-    }
     public int minDeletion(String s, int k) {
-     PriorityQueue<pair> pq = new PriorityQueue<>((a, b) -> Integer.compare(b.fre, a.fre));
-        HashMap<Character,Integer> hs=new HashMap<>();
+        int fre[]=new int[26];
 
         for(int i=0;i<s.length();i++){
             char ch=s.charAt(i);
-            hs.put(ch,hs.getOrDefault(ch,0)+1);
+            fre[ch-'a']++;
         }
 
-        for (char key : hs.keySet()) {
-          pq.offer(new pair(key, hs.get(key)));
-        }
+        Arrays.sort(fre);
+        
+        for(int i=25;i>=0;i--){
+            if(k==0) break;
 
-        while(k > 0 && k < pq.size()){
-            pq.poll();
-            k--;
+            if(fre[i]!=0){
+                fre[i]=0;
+                k--;
+            }
         }
-        if(k >0 ) return 0;
-        int ans =0;
-        while(!pq.isEmpty()){
-            pair a=pq.poll();
-            ans +=a.fre;
+        int ans=0;
+        for(int i=0;i<26;i++){
+            ans +=fre[i];
         }
 
         return ans;
