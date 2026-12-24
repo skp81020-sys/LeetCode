@@ -598,6 +598,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/skp81020-sys/LeetCode/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/skp81020-sys/LeetCode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/skp81020-sys/LeetCode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/skp81020-sys/LeetCode/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/skp81020-sys/LeetCode/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/skp81020-sys/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/skp81020-sys/LeetCode/tree/master/0509-fibonacci-number) |
@@ -980,4 +981,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/skp81020-sys/LeetCode/tree/master/0062-unique-paths) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/skp81020-sys/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
