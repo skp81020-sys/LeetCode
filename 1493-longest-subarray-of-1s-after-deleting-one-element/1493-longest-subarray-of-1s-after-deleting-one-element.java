@@ -1,21 +1,22 @@
 class Solution {
     public int longestSubarray(int[] nums) {
-        int low=0;
-        int high=0;
-        int  one=0;
-        int window=0;
-        for(high=0;high<nums.length;high++){
-            if(nums[high]==1) one++;
-            int len=high-low+1;
+        int k=1;
+        int n=nums.length;
+        int lo=0;
+        int ans=0;
+        int zero=0;
 
-            if((len-one) > 1){
-                if(nums[low]==1) one--;
-                low++;
-            } 
-            len=high-low+1;
-            window=Math.max(window,len);
+        for(int right=0;right<n;right++){
+            if(nums[right]==0){
+                zero++;
+            }
+            while(zero > k ){
+                if(nums[lo] == 0 ) zero--;
+                lo++;
+            }
+
+            ans =Math.max(ans,right-lo+1);
         }
-
-        return window-1;
+        return ans-1;
     }
 }
