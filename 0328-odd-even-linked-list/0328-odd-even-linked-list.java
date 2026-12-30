@@ -10,33 +10,28 @@
  */
 class Solution {
     public ListNode oddEvenList(ListNode head) {
-        ListNode newhead=new ListNode(100);
-        ListNode tn=newhead;
-        int i=1;
-        // add Odd Numbers 
-        ListNode temp=head;
-        while(temp !=null){
-            if(i % 2 !=0){
-                ListNode n=new ListNode(temp.val);
-                tn.next=n;
-                tn=n;
-            }
-             i++;
-            temp=temp.next;
-        }
 
-         i=1;
-        // add Odd Numbers 
-          temp=head;
-        while(temp !=null){
-            if(i % 2 ==0){
-                ListNode n=new ListNode(temp.val);
-                tn.next=n;
-                tn=n;
+        ListNode odd=new  ListNode(100);
+        ListNode even=new  ListNode(100);
+        ListNode  ans=odd;
+        int i=1;
+        ListNode evenHead = even;
+        while(head !=null){
+            ListNode newNode=new ListNode(head.val);
+            if(i %2==0){
+                even.next=newNode;
+                even=even.next;
+            }else {
+                odd.next=newNode;
+                odd=odd.next;
             }
-             i++;
-            temp=temp.next;
+
+            head=head.next;
+            i++;
         }
-        return newhead.next;
+        odd.next=evenHead.next;
+
+        return ans.next;
+
     }
 }
