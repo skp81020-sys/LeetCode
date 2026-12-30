@@ -19,19 +19,10 @@ class Solution {
             b[ch-'a']++;
         }
 
-        PriorityQueue<Integer>  f=new PriorityQueue<>();
-        PriorityQueue<Integer>  s=new PriorityQueue<>();
+       Arrays.sort(a);
+       Arrays.sort(b);
 
-        for(int i=0;i<26;i++){
-            if(a[i]!=0)   f.add(a[i]);
-            if(b[i]!=0)   s.add(b[i]);
-        } 
-
-        while(!f.isEmpty()){
-            int x=f.poll();
-            int y=s.poll();
-            if(x !=y) return false;
-        }      
-        return true;
+               
+        return  Arrays.equals(a,b);
     }
 }
