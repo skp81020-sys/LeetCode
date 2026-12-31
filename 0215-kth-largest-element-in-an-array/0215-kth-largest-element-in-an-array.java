@@ -1,11 +1,15 @@
 class Solution {
-    public int findKthLargest(int[] arr, int k) {
-        PriorityQueue<Integer> p = new PriorityQueue<>();
-        for(int i=0;i<arr.length;i++){
-            p.add(arr[i]);
-            if(p.size() > k) p.poll();
+    public int findKthLargest(int[] nums, int k) {
+        PriorityQueue<Integer> pq=new PriorityQueue<>();
+        int n=nums.length;
+        for(int i=0;i<n;i++){
+            pq.offer(nums[i]);
+
+            while(pq.size() > k ){
+                pq.poll();
+            }
         }
-        
-        return p.peek();
+
+        return pq.poll();
     }
 }
