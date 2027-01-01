@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2215-find-the-difference-of-two-arrays](https://github.com/skp81020-sys/LeetCode/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2256-minimum-average-difference](https://github.com/skp81020-sys/LeetCode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/skp81020-sys/LeetCode/tree/master/2295-replace-elements-in-an-array) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/skp81020-sys/LeetCode/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2301-match-substring-after-replacement](https://github.com/skp81020-sys/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/skp81020-sys/LeetCode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2352-equal-row-and-column-pairs](https://github.com/skp81020-sys/LeetCode/tree/master/2352-equal-row-and-column-pairs) |
@@ -282,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1657-determine-if-two-strings-are-close](https://github.com/skp81020-sys/LeetCode/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/skp81020-sys/LeetCode/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/skp81020-sys/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/skp81020-sys/LeetCode/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/skp81020-sys/LeetCode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/skp81020-sys/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/skp81020-sys/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -391,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1671-minimum-number-of-removals-to-make-mountain-array](https://github.com/skp81020-sys/LeetCode/tree/master/1671-minimum-number-of-removals-to-make-mountain-array) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/skp81020-sys/LeetCode/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/skp81020-sys/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/skp81020-sys/LeetCode/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/skp81020-sys/LeetCode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3934-smallest-unique-subarray](https://github.com/skp81020-sys/LeetCode/tree/master/3934-smallest-unique-subarray) |
 ## Depth-First Search
@@ -830,6 +833,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/skp81020-sys/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/skp81020-sys/LeetCode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/skp81020-sys/LeetCode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [2300-successful-pairs-of-spells-and-potions](https://github.com/skp81020-sys/LeetCode/tree/master/2300-successful-pairs-of-spells-and-potions) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/skp81020-sys/LeetCode/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3983-subsequence-after-one-replacement](https://github.com/skp81020-sys/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## Monotonic Stack
