@@ -1,25 +1,16 @@
 class Solution {
-    public boolean canJump(int[] arr) {
-          int n=arr.length;
+    public boolean canJump(int[] nums) {
+        int jump=0;
+        int n=nums.length;
+        for(int i=0;i<nums.length;i++){
+            if(i > jump) return false;
 
-        boolean dp[]=new  boolean[n];
-        // Base case 
-       
-        for(int i=0;i<n-1;i++){
-            dp[i]=false;
+           jump = Math.max(jump, i + nums[i]);
+
+
+            if(jump >=n-1) return true;
         }
-         dp[n-1]=true;
-        for(int i=n-2;i>=0;i--){
-            int step=arr[i];
-            int ans=Integer.MAX_VALUE;
-            for(int j=i+1;j<=i+step && j<n ;j++){
-                if(dp[j]){
-                    dp[i]=true;
-                    break;
-                }
-            }
-             
-        }
-        return dp[0];
+
+        return false;
     }
 }
